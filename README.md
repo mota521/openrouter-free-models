@@ -2,7 +2,7 @@
 
 OpenRouter 上目前免费的模型名单，每天早上 8 点自动扫描更新。
 
-## 名单（2026年12月2日，共 13 个）
+## 名单（2026年12月3日，共 13 个）
 
 | 模型 | 说明 |
 |---|---|
@@ -17,7 +17,7 @@ OpenRouter 上目前免费的模型名单，每天早上 8 点自动扫描更新
 | nvidia/nemotron-3.5-lightning:free | NVIDIA Nemotron 3.5 Lightning |
 | nvidia/nemotron-3.5-super-vl:free | NVIDIA Nemotron 3.5 Super VL（视觉） |
 | openrouter/free | OpenRouter 免费路由，自动选免费模型 |
-| recursive/flint-v1.0:free | Flint v1.0 |
+| recursive/flint-v1.1:free | Flint v1.1 |
 | scaledown/toolcall:free | ScaleDown Toolcall（工具调用） |
 
 每个模型在 OpenRouter 上的页面：`https://openrouter.ai/<模型 ID>`，也可以直接去 [OpenRouter 模型页](https://openrouter.ai/models)筛“免费”查看实时列表。

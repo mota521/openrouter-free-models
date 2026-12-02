@@ -1,6 +1,6 @@
 {
   "source": "OpenRouter 免费模型名单（每天早上 8 点自动扫描）",
-  "checked_at": "2026-12-01T23:55:40.258348+00:00",
+  "checked_at": "2026-12-02T23:55:36.350937+00:00",
   "free_count": 13,
   "eligible_100b_toolcalling": 0,
   "models": [
@@ -60,9 +60,9 @@
       "openrouter_url": "https://openrouter.ai/openrouter/free"
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "note": "Flint v1.0",
-      "openrouter_url": "https://openrouter.ai/recursive/flint-v1.0:free"
+      "id": "recursive/flint-v1.1:free",
+      "note": "Flint v1.1",
+      "openrouter_url": "https://openrouter.ai/recursive/flint-v1.1:free"
     },
     {
       "id": "scaledown/toolcall:free",
