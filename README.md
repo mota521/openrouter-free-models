@@ -2,7 +2,7 @@
 
 OpenRouter 上目前免费的模型名单，每天早上 8 点自动扫描更新。
 
-## 名单（2026年12月3日，共 13 个）
+## 名单（2026年12月4日，共 15 个）
 
 | 模型 | 说明 |
 |---|---|
@@ -17,14 +17,16 @@ OpenRouter 上目前免费的模型名单，每天早上 8 点自动扫描更新
 | nvidia/nemotron-3.5-lightning:free | NVIDIA Nemotron 3.5 Lightning |
 | nvidia/nemotron-3.5-super-vl:free | NVIDIA Nemotron 3.5 Super VL（视觉） |
 | openrouter/free | OpenRouter 免费路由，自动选免费模型 |
+| particle-ai/particle-1:free | Particle 1 |
 | recursive/flint-v1.1:free | Flint v1.1 |
 | scaledown/toolcall:free | ScaleDown Toolcall（工具调用） |
+| ~recursive/flint-latest:free | Flint 最新版 |
 
 每个模型在 OpenRouter 上的页面：`https://openrouter.ai/<模型 ID>`，也可以直接去 [OpenRouter 模型页](https://openrouter.ai/models)筛“免费”查看实时列表。
 
 ## 重要说明
 
-这 13 个里目前没有同时满足 **100B 参数以上 + 支持工具调用** 的，Pi 子代理能直接用的还是 0 个，先当参考名单看。
+这 15 个里目前没有同时满足 **100B 参数以上 + 支持工具调用** 的，Pi 子代理能直接用的还是 0 个，先当参考名单看。
 
 ## 数据
 
