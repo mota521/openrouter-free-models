@@ -2,7 +2,7 @@
 
 OpenRouter 上目前免费的模型名单，每天早上 8 点自动扫描更新。
 
-## 名单（2026年12月4日，共 15 个）
+## 名单（2026年12月6日，共 16 个）
 
 | 模型 | 说明 |
 |---|---|
@@ -20,13 +20,14 @@ OpenRouter 上目前免费的模型名单，每天早上 8 点自动扫描更新
 | particle-ai/particle-1:free | Particle 1 |
 | recursive/flint-v1.1:free | Flint v1.1 |
 | scaledown/toolcall:free | ScaleDown Toolcall（工具调用） |
+| stealth/tinsel-alpha | Tinsel Alpha 小模型，高频编码与工具调用 |
 | ~recursive/flint-latest:free | Flint 最新版 |
 
 每个模型在 OpenRouter 上的页面：`https://openrouter.ai/<模型 ID>`，也可以直接去 [OpenRouter 模型页](https://openrouter.ai/models)筛“免费”查看实时列表。
 
 ## 重要说明
 
-这 15 个里目前没有同时满足 **100B 参数以上 + 支持工具调用** 的，Pi 子代理能直接用的还是 0 个，先当参考名单看。
+这 16 个里目前没有同时满足 **100B 参数以上 + 支持工具调用** 的，Pi 子代理能直接用的还是 0 个，先当参考名单看。
 
 ## 数据
 

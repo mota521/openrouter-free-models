@@ -1,7 +1,7 @@
 {
   "source": "OpenRouter 免费模型名单（每天早上 8 点自动扫描）",
-  "checked_at": "2026-12-03T23:55:40.471158+00:00",
-  "free_count": 15,
+  "checked_at": "2026-12-05T23:55:36.460298+00:00",
+  "free_count": 16,
   "eligible_100b_toolcalling": 0,
   "models": [
     {
@@ -73,6 +73,11 @@
       "id": "scaledown/toolcall:free",
       "note": "ScaleDown Toolcall（工具调用）",
       "openrouter_url": "https://openrouter.ai/scaledown/toolcall:free"
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "note": "Tinsel Alpha 小模型，高频编码与工具调用",
+      "openrouter_url": "https://openrouter.ai/stealth/tinsel-alpha"
     },
     {
       "id": "~recursive/flint-latest:free",
