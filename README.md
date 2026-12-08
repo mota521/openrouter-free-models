@@ -2,7 +2,7 @@
 
 OpenRouter 上目前免费的模型名单，每天早上 8 点自动扫描更新。
 
-## 名单（2026年12月8日，共 15 个）
+## 名单（2026年12月9日，共 15 个）
 
 | 模型 | 说明 |
 |---|---|
@@ -11,6 +11,7 @@ OpenRouter 上目前免费的模型名单，每天早上 8 点自动扫描更新
 | google/lyria-3-clip-preview | Google Lyria 3 音乐片段预览版 |
 | google/lyria-3-pro-preview | Google Lyria 3 音乐专业预览版 |
 | liquid/lfm-3-1.7b:free | Liquid LFM 3 1.7B |
+| meta/muse-ember-1.1:free | Meta Muse Ember 1.1 |
 | nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free | NVIDIA Nemotron 3 Nano 30B 推理版 |
 | nvidia/nemotron-3-ultra-550b-a55b:free | NVIDIA Nemotron 3 Ultra 550B |
 | nvidia/nemotron-3.5-lightning:free | NVIDIA Nemotron 3.5 Lightning |
@@ -19,7 +20,6 @@ OpenRouter 上目前免费的模型名单，每天早上 8 点自动扫描更新
 | particle-ai/particle-1:free | Particle 1 |
 | recursive/flint-v1.1:free | Flint v1.1 |
 | scaledown/toolcall:free | ScaleDown Toolcall（工具调用） |
-| stealth/tinsel-alpha | Tinsel Alpha 小模型，高频编码与工具调用 |
 | ~recursive/flint-latest:free | Flint 最新版 |
 
 每个模型在 OpenRouter 上的页面：`https://openrouter.ai/<模型 ID>`，也可以直接去 [OpenRouter 模型页](https://openrouter.ai/models)筛“免费”查看实时列表。

@@ -1,6 +1,6 @@
 {
   "source": "OpenRouter 免费模型名单（每天早上 8 点自动扫描）",
-  "checked_at": "2026-12-07T23:55:48.531238+00:00",
+  "checked_at": "2026-12-08T23:55:54.546029+00:00",
   "free_count": 15,
   "eligible_100b_toolcalling": 0,
   "models": [
@@ -28,6 +28,11 @@
       "id": "liquid/lfm-3-1.7b:free",
       "note": "Liquid LFM 3 1.7B",
       "openrouter_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free"
+    },
+    {
+      "id": "meta/muse-ember-1.1:free",
+      "note": "Meta Muse Ember 1.1",
+      "openrouter_url": "https://openrouter.ai/meta/muse-ember-1.1:free"
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -68,11 +73,6 @@
       "id": "scaledown/toolcall:free",
       "note": "ScaleDown Toolcall（工具调用）",
       "openrouter_url": "https://openrouter.ai/scaledown/toolcall:free"
-    },
-    {
-      "id": "stealth/tinsel-alpha",
-      "note": "Tinsel Alpha 小模型，高频编码与工具调用",
-      "openrouter_url": "https://openrouter.ai/stealth/tinsel-alpha"
     },
     {
       "id": "~recursive/flint-latest:free",
